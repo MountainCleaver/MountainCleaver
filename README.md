@@ -1,12 +1,3 @@
-<div align="center">
-
-# Hi there, I'm MountainCleaver 👋
-### Full-Stack Web Developer | Building Clean, Practical Web Apps
-
-</div>
-
----
-
 # 💻 Tech Stack
 
 ### Languages
@@ -41,11 +32,6 @@
 ---
 
 # 📊 GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.shion.dev/api?username=MountainCleaver&theme=darcula&hide_border=false&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MountainCleaver&theme=darcula&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=MountainCleaver&theme=darcula&hide_border=false" />
